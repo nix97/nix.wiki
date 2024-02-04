@@ -24,9 +24,9 @@ using Runge-Kutta fourth-order formula(RK4)
 Diff equation Y'''(t)=F(t,y,y',y'')
 use IVP(Initial Value Problem)
 
-### 4. Conversion Number 
+### 4. Conversion Number
 //app Conversion Number(lazarus pascal)
-build in Lazarus 1.6.4 is an app for converting number from base to base (binary, octal, decimal, hexadecimal).   
+Build in Lazarus 1.6.4 is an app for converting number from base to base (binary, octal, decimal, hexadecimal).   
 
 ### 5. Matrix Determinant 
 //app Matrix Determinant(lazarus pascal)
